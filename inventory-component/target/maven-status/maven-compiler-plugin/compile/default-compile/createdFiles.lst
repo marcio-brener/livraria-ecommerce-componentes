@@ -1,0 +1,3 @@
+br\ifsp\ecommerce\inventory\SimpleInventoryService.class
+br\ifsp\ecommerce\inventory\InventoryNotifier.class
+br\ifsp\ecommerce\inventory\InventoryService.class

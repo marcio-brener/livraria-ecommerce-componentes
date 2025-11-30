@@ -1,0 +1,9 @@
+br\ifsp\ecommerce\domain\BookFormat.class
+br\ifsp\ecommerce\domain\Customer.class
+br\ifsp\ecommerce\domain\Order.class
+br\ifsp\ecommerce\domain\OrderStatus.class
+br\ifsp\ecommerce\domain\BookStatus.class
+br\ifsp\ecommerce\domain\PaymentInfo.class
+br\ifsp\ecommerce\domain\Book.class
+br\ifsp\ecommerce\domain\PaymentMethod.class
+br\ifsp\ecommerce\domain\OrderItem.class

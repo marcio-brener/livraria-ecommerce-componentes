@@ -1,0 +1,4 @@
+br\ifsp\ecommerce\order\SimpleOrderService.class
+br\ifsp\ecommerce\order\OrderService.class
+br\ifsp\ecommerce\order\PlaceOrderUseCase.class
+br\ifsp\ecommerce\order\PlaceOrderUseCase$OrderException.class

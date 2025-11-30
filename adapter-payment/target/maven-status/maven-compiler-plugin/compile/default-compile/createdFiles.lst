@@ -1,0 +1,8 @@
+br\ifsp\ecommerce\payment\PaymentRequest.class
+br\ifsp\ecommerce\payment\DummyPaymentGateway.class
+br\ifsp\ecommerce\payment\PaymentInfo.class
+br\ifsp\ecommerce\payment\PaymentGateway.class
+br\ifsp\ecommerce\payment\PaymentResponse.class
+br\ifsp\ecommerce\payment\PaymentProcessor$PaymentCalculation.class
+br\ifsp\ecommerce\payment\PaymentProcessor.class
+br\ifsp\ecommerce\payment\PaymentMethod.class
